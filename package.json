@@ -1,0 +1,11 @@
+{
+  "name": "snow-quiz-fullhd",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test tests/quiz.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  }
+}
